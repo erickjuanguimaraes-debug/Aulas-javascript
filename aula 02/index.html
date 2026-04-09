@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="style"
+    <title>Sistema Escolar</title>
+  </head>
+
+  <body>
+    <h1>Situação do aluno</h1>
+
+    <label for="inNome">Nome do aluno:</label>
+    <input type="text" id="inNome" />
+    <br /><br />
+
+    <label for="inNota1">Nota 1:</label>
+    <input type="number" id="inNota1" />
+    <br /><br />
+
+    <label for="inNota2">Nota 2:</label>
+    <input type="number" id="inNota2" />
+    <br /><br />
+
+    <button id="btResultado">
+      Exibir Média e Situação
+    </button>
+
+    <h3 id="outMedia"></h3>
+    <h3 id="outSituacao"></h3>
+
+    <!-- ligação com o JS -->
+    <script src="escola.js"></script>
+  </body>
+</html>

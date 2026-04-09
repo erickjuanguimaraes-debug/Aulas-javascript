@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  color: white;
+  text-align: center;
+}
+
+h2::after {
+  content: " 🍔🛒";
+}
+
+button {
+  margin: 5px;
+  padding: 8px;
+  border: none;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: red;
+}
+
+button::after {
+  content: "";
+}
+
+#lista-carrinho {
+  margin-top: 15px;
+}
+
+#lista-carrinho::before {
+  content: "🧾 ";
+}
+
+#total {
+  display: block;
+  margin-top: 10px;
+  color: red;
+}
+
+#total::before {
+  content: "";
+}
